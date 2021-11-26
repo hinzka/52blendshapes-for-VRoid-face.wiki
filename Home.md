@@ -1,6 +1,6 @@
 Welcome to the 52blendshapes-for-VRoid-face wiki!
   
-#**PerfectSync facial adjustment TIPS**
+# **PerfectSync facial adjustment TIPS**
 https://hinzka.hatenablog.com/entry/2021/05/08/105733    
   
   
@@ -8,7 +8,7 @@ https://hinzka.hatenablog.com/entry/2021/05/08/105733
 
   
   
-#**パーフェクトシンク表情調整TIPS**
+# **パーフェクトシンク表情調整TIPS**
 https://hinzka.hatenablog.com/entry/2021/05/05/233915    
 
 <img width="556" alt="2021-11-26_23h16_29" src="https://user-images.githubusercontent.com/32916633/143596012-6ad52242-14a2-4685-8e3b-6677a02edd85.png">
