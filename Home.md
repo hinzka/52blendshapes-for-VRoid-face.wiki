@@ -1,5 +1,12 @@
 Welcome to the 52blendshapes-for-VRoid-face wiki!
   
+正式版は男女どちらのデータからでもコピー可能です。  
+顎をしっかり動かしたい場合は男性版データがおすすめです。  
+
+The official version of VRoid Studio can be copied from both male and female data.  
+If you want to move the chin well, the male version data is recommended.  
+
+
 # **PerfectSync facial adjustment TIPS**
 https://hinzka.hatenablog.com/entry/2021/05/08/105733    
   
