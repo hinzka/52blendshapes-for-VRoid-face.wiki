@@ -1,5 +1,9 @@
-Welcome to the 52blendshapes-for-VRoid-face wiki!
-  
+Welcome to the 52blendshapes-for-VRoid-face wiki
+
+# **iPhone顔トラッキング用 52BlendShapes**
+https://hinzka.hatenablog.com/entry/2021/12/02/005814
+
+
 正式版は男女どちらのデータからでもコピー可能です。  
 ・顎をしっかり動かしたい場合は男性版データがおすすめです。  
 ・「口の横幅」を大きく設定しているモデルは男性版データがおすすめです。  
@@ -11,6 +15,9 @@ https://hinzka.hatenablog.com/entry/2021/05/05/233915
 
 <img width="300" alt="2021-11-26_23h16_29" src="https://user-images.githubusercontent.com/32916633/143596012-6ad52242-14a2-4685-8e3b-6677a02edd85.png">
 
+
+# **52 blendshapes for iPhone face Tracking**
+https://hinzka.hatenablog.com/entry/2021/12/21/222635
 
 
 The official version of VRoid Studio can be copied from both male and female data.  
