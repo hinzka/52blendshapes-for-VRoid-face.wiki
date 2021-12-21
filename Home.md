@@ -1,8 +1,8 @@
 Welcome to the 52blendshapes-for-VRoid-face wiki
 
-# **iPhone顔トラッキング用 52BlendShapes**
-https://hinzka.hatenablog.com/entry/2021/12/02/005814
-
+# **iPhone顔トラッキング用 52BlendShapes**  
+https://hinzka.hatenablog.com/entry/2021/12/02/005814  
+<img width="300" alt="52bs_English" src="https://user-images.githubusercontent.com/32916633/146957969-5515ac72-66b5-4a5d-8dcf-7da49bee2ce2.png">  
 
 正式版は男女どちらのデータからでもコピー可能です。  
 ・顎をしっかり動かしたい場合は男性版データがおすすめです。  
