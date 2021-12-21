@@ -16,9 +16,9 @@ https://hinzka.hatenablog.com/entry/2021/05/05/233915
 <img width="300" alt="2021-11-26_23h16_29" src="https://user-images.githubusercontent.com/32916633/143596012-6ad52242-14a2-4685-8e3b-6677a02edd85.png">
 
 
-# **52 blendshapes for iPhone face Tracking**
-https://hinzka.hatenablog.com/entry/2021/12/21/222635
-
+# **52 blendshapes for iPhone face Tracking**  
+https://hinzka.hatenablog.com/entry/2021/12/21/222635  
+<img width="300" alt="52bs_English" src="https://user-images.githubusercontent.com/32916633/146957673-482898eb-b5aa-4e67-9ee1-87ce14f319b9.png">
 
 The official version of VRoid Studio can be copied from both male and female data.  
 - If you want to move the jaw firmly, the male version of the data is recommended.  
